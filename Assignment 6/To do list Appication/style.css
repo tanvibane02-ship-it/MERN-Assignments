@@ -1,0 +1,136 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f0edff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: white;
+    padding: 35px;
+    width: 650px;
+    max-width: 90%;
+    box-sizing: border-box;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+    text-align: center;
+    color: #151542;
+    margin-bottom: 30px;
+}
+
+.input-section {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+input[type="text"] {
+    flex: 1;
+    min-width: 0;
+    padding: 15px;
+    font-size: 17px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+}
+
+.add-btn {
+    background: #742de0;
+    color: white;
+    border: none;
+    padding: 15px 20px;
+    border-radius: 10px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.add-btn:hover {
+    background: #5d20ba;
+}
+
+.task-stats {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.total, .completed-count {
+    flex: 1;
+    text-align: center;
+    padding: 18px 10px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.total {
+    background: #e1f0ff;
+    color: #113b91;
+}
+
+.completed-count {
+    background: #e3f8e7;
+    color: #13732b;
+}
+
+#taskList {
+    list-style: none;
+    padding: 0;
+}
+
+#taskList li {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 2px solid #eee;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+#taskList li.completed {
+    background: #e0f7e0;
+}
+
+#taskList li.completed .task-text {
+    text-decoration: line-through;
+    color: #666;
+}
+
+.task-text {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+input[type="checkbox"] {
+    width: 22px;
+    height: 22px;
+    accent-color: blue;
+    cursor: pointer;
+}
+
+.delete-btn {
+    background: #e62929;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background: #ba1717;
+}
+
+@media (max-width: 500px) {
+    .input-section,
+    .task-stats {
+        flex-direction: column;
+    }
+}
